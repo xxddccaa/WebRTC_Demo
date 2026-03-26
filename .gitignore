@@ -1,0 +1,61 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and runtime files
+*.log
+logs/
+.logs/
+*.pid
+*.out
+*.err
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.npm/
+.pnpm-store/
+.yarn/
+.cache/
+coverage/
+
+# Docker / local data
+*.tar
+tmp/
+temp/
+
+# Media and model artifacts (keep repo light)
+*.onnx
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.gguf
